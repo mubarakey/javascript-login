@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Respondent - Log in</title>
+  <link rel="stylesheet" href="./stylesheets/style.css" />
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- LEFT: Auth panel -->
+    <section class="auth-panel">
+
+      <div class="logo">
+        <span class="logo-mark">R</span>
+        <span class="logo-text">Respondent</span>
+      </div>
+
+      <div class="auth-card">
+
+        <!-- Tabs -->
+        <div class="tabs" id="tabs">
+          <button class="tab tab--active" id="loginTab" data-tab="login">Log in</button>
+          <button class="tab" id="signupTab" data-tab="signup">Sign up</button>
+        </div>
+
+        <h1 class="welcome-heading" id="heading">Welcome back</h1>
+        <p class="welcome-sub" id="subheading">Please enter your details below.</p>
+
+        <!-- Login form -->
+        <form class="auth-form" id="loginForm">
+
+          <div class="field">
+            <label for="email">Email<span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="field">
+            <label for="password">Password<span class="required">*</span></label>
+            <div class="password-wrap">
+              <input type="password" id="password" name="password" placeholder="••••••••••" required />
+              <button type="button" class="toggle-password" id="togglePassword" aria-label="Show password">👁</button>
+            </div>
+          </div>
+
+          <a href="#" class="forgot-link" id="forgotPassword">Forgot password</a>
+
+          <button type="submit" class="btn-primary" id="loginBtn">Log in</button>
+
+        </form>
+
+        <div class="divider">
+          <span>Or log in with</span>
+        </div>
+
+        <div class="social-buttons">
+          <button class="btn-social" id="linkedinBtn">
+            <span class="social-icon">in</span> LinkedIn
+          </button>
+          <button class="btn-social" id="facebookBtn">
+            <span class="social-icon">f</span> Facebook
+          </button>
+        </div>
+
+      </div>
+
+      <footer class="footer">© Respondent 2026</footer>
+
+    </section>
+
+    <!-- RIGHT: Promo panel -->
+    <section class="promo-panel">
+
+      <div class="promo-carousel" id="carousel">
+
+        <div class="promo-slide promo-slide--active" data-slide="0">
+          <div class="study-card">
+            <div class="study-row">
+              <span class="study-type"><i class="dot dot--survey"></i> Survey</span>
+              <span class="study-price">$15 <small>USD</small></span>
+            </div>
+            <p class="study-title">People who use money management tools in their daily life</p>
+            <div class="study-meta">
+              <span>🕐 8 mins</span>
+              <span>📅 by 8 Aug</span>
+            </div>
+          </div>
+
+          <div class="study-card">
+            <div class="study-row">
+              <span class="study-type"><i class="dot dot--person"></i> In person</span>
+              <span class="study-price">$150 <small>USD</small></span>
+            </div>
+            <p class="study-title">Get Rewarded for About Premium Apartment Rentals</p>
+            <div class="study-meta">
+              <span>🕐 2 hrs</span>
+              <span>📅 by 30 Sep</span>
+            </div>
+          </div>
+
+          <div class="study-card study-card--floating">
+            <div class="study-row">
+              <span class="study-type"><i class="dot dot--video"></i> Video call</span>
+              <span class="study-price">$125 <small>USD</small></span>
+            </div>
+            <p class="study-title">Looking for your opinion on Food and Beverage!</p>
+            <div class="study-meta">
+              <span>🕐 1.5 hrs</span>
+              <span>📅 by 21 Sep</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <h2 class="promo-heading">Get paid to share your opinion</h2>
+      <p class="promo-sub">Find paid remote and in-person research studies you'll be well-compensated for.</p>
+
+      <div class="carousel-controls">
+        <button class="carousel-arrow" id="prevSlide" aria-label="Previous slide">‹</button>
+        <div class="carousel-dots" id="dots">
+          <button class="dot-indicator dot-indicator--active" data-dot="0"></button>
+          <button class="dot-indicator" data-dot="1"></button>
+          <button class="dot-indicator" data-dot="2"></button>
+        </div>
+        <button class="carousel-arrow" id="nextSlide" aria-label="Next slide">›</button>
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
